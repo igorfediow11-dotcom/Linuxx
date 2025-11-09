@@ -1,0 +1,2 @@
+# Linuxx
+Zacząć z linux
